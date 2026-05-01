@@ -1,0 +1,48 @@
+Ось 10 killer-фіч для Walker, базуючись на аналізі ринку, болей користувачів Life360/Zenly та трендів 2025-2026:
+
+---
+
+### 1. SOS-кнопка з автолокацією
+Довге натискання → гучний сигнал + автоматичне повідомлення всім в групі з GPS-координатами. Life360 має crash detection, але він [часто не працює](https://www.trustpilot.com/review/life360.com). Проста SOS-кнопка надійніша і критично важлива для походів/подорожей.
+
+### 2. Ghost Mode / Freeze Location
+Як у Zenly — можливість "заморозити" свою мітку на мапі. Користувач контролює приватність без виходу з групи. [Саме це робило Zenly популярним](https://techcrunch.com/2022/12/05/zenly-was-the-best-social-app-and-it-will-sadly-shut-down-on-february-3rd/) серед молоді — відчуття контролю, а не стеження.
+
+### 3. Тимчасові групи з автовидаленням
+"Створи групу на 4 години для фестивалю" → після закінчення група автоматично архівується, історія зберігається. [Glympse](https://www.popsci.com/diy/location-sharing-apps/) побудований на цьому принципі — тимчасовий шерінг без зобов'язань. Ідеально для івентів, подорожей, доставок.
+
+### 4. Геозони з нотифікаціями
+Намалюй зону на мапі → отримуй сповіщення коли хтось входить/виходить. "Дай знати коли будеш біля дому." [Головна скарга на Life360](https://www.safetydetectives.com/best-parental-control/life360/) — нотифікації про зони приходять із запізненням або не приходять взагалі.
+
+### 5. Голосові повідомлення на мапі (Voice Pins)
+Залиш голосову мітку прив'язану до GPS-точки. "Тут небезпечний спуск" або "Зустрічаємось біля цього кафе". Ніхто з конкурентів цього не має — це поєднання чату + мапи в одне ціле.
+
+### 6. ETA (час прибуття) в реальному часі
+Натиснув "Їду!" → всі в групі бачать маршрут і живий countdown до прибуття. Як Uber, але для друзів. WhatsApp має live location, але [без ETA і маршруту](https://impulsec.com/parental-control-software/best-apps-for-location-sharing/).
+
+### 7. Offline-мапа з mesh-локацією
+Завантаж офлайн-мапу для зони без інтернету. Якщо два пристрої Walker поруч — обмін координатами через Bluetooth/P2P. Критично для [гірських походів де немає зв'язку](https://nailthetrail.com/best-hiking-apps-test-review/).
+
+### 8. Статуси на мітці (Zenly-style)
+Автоматичні або ручні статуси на аватарі: "вдома", "в дорозі", "на роботі", "не турбувати". [Zenly робив це елегантно](https://techcrunch.com/2022/04/22/how-zenly-made-social-maps-cool-again-and-whats-next/) — бачиш статус друга без необхідності писати. Зменшує потребу в повідомленнях.
+
+### 9. Рівень заряду батареї учасників
+Показуй % батареї кожного в групі. [Одна з найулюбленіших фіч Zenly](https://favshq.com/blog/the-journey-of-zenly) — "він не відповідає бо у нього 3% батареї". Проста фіча, але дуже корисна для координації.
+
+### 10. Trip Recording з таймлайном
+Запис подорожі як "альбом": маршрут на мапі + фото прив'язані до точок + хронологія зупинок. Після походу/поїздки — красивий summary. Strava робить це для [спорту](https://www.strava.com/sports/hiking), але ніхто — для групових подорожей.
+
+---
+
+**Пріоритет для MVP:** SOS-кнопка (#1), Ghost Mode (#2), Тимчасові групи (#3) — це три фічі які одразу відрізняють Walker від "ще одного Life360" і закривають болі, які конкуренти ігнорують.
+
+Sources:
+- [Zenly - best social app (TechCrunch)](https://techcrunch.com/2022/12/05/zenly-was-the-best-social-app-and-it-will-sadly-shut-down-on-february-3rd/)
+- [How Zenly made social maps cool (TechCrunch)](https://techcrunch.com/2022/04/22/how-zenly-made-social-maps-cool-again-and-whats-next/)
+- [The Journey of Zenly (Favs)](https://favshq.com/blog/the-journey-of-zenly)
+- [Life360 Review 2026 (SafetyDetectives)](https://www.safetydetectives.com/best-parental-control/life360/)
+- [Life360 Reviews (Trustpilot)](https://www.trustpilot.com/review/life360.com)
+- [Best Location Sharing Apps 2026 (Impulsec)](https://impulsec.com/parental-control-software/best-apps-for-location-sharing/)
+- [Best Hiking Apps 2026 (Nail the Trail)](https://nailthetrail.com/best-hiking-apps-test-review/)
+- [Location sharing apps (Popular Science)](https://www.popsci.com/diy/location-sharing-apps/)
+- [Location Tracking Trends (A3Logics)](https://www.a3logics.com/blog/location-tracking-app-trends-and-predictions/)
